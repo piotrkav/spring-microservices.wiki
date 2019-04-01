@@ -19,4 +19,4 @@ as Netflix Zuul Gateway redirects with usage of the discovery service.
 
 
 ***
-(services/PSIDI_component_diagram.png)
+![Microservices architecture](services/PSIDI_component_diagram.png)
