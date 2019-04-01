@@ -16,3 +16,7 @@ It is divided to 2 services:
 Services are registered in Eureka Discovery Serice.
 Both are running on diffrent ports, but are accessable on port 8765, 
 as Netflix Zuul Gateway redirects with usage of the discovery service.
+
+
+***
+
